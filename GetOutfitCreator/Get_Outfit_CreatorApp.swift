@@ -1,6 +1,6 @@
 //
 //  Get_Outfit_CreatorApp.swift
-//  Get Outfit Creator
+//  GetOutfitCreator
 //
 //  Created by Denis Bystruev on 1/15/26.
 //

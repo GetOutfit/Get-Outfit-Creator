@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  Get Outfit Creator
+//  GetOutfitCreator
 //
 //  Created by Denis Bystruev on 1/15/26.
 //
@@ -17,8 +17,4 @@ struct ContentView: View {
         }
         .padding()
     }
-}
-
-#Preview {
-    ContentView()
 }
